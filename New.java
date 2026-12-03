@@ -1,16 +1,15 @@
 
 public class New {
     public static void main(String[] args) {
-        int num=234;
-        int rev=0;
-        while(num>0){
-            int idx=num%10;
-            rev=rev*10+idx;
-            num=num/10;
-        }
-        System.out.println(rev);
-
-        
-
+      int a=0;
+      int b=1;
+      for(int i=1;i<=10;i++){
+        System.out.println(a +"");
+        int next=a+b;
+        a=b;
+        b=next;
+    
+      }
+       }
     }
-}
+
